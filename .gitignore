@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.faiss_index/
+.chroma/
+.cache/
+streamlit.out.log
+streamlit.err.log
+*.log
